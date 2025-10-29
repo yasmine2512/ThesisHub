@@ -1,0 +1,195 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+      font-family: 'Roboto', sans-serif;
+      background: linear-gradient(to bottom right, #e0eafc, #cfdef3);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+  }
+  
+  /* Header */
+  header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #001f54;
+      color: white;
+      padding: 20px 50px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+      animation: fadeDown 1s ease;
+  }
+  
+  .logo {
+      font-size: 28px;
+      font-weight: bold;
+      letter-spacing: 1px;
+  }
+  
+  nav ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+  }
+  nav ul li{
+    align-content: center; 
+      vertical-align: middle;
+  }
+      nav ul li a {
+          color: white;
+          text-decoration: none;
+          font-weight: 600;
+          position: relative;
+          transition: color 0.3s;
+      }
+  
+          nav ul li a::after {
+              content: '';
+              position: absolute;
+              width: 0%;
+              height: 2px;
+              background: white;
+              left: 0;
+              bottom: -5px;
+              transition: width 0.3s;
+          }
+  
+          nav ul li a:hover::after {
+              width: 100%;
+          }
+  .btn {
+      background: white;
+      color: #001f54;
+      padding: 8px 20px;
+      border-radius: 30px;
+      font-weight: bold;
+      transition: background 0.3s, color 0.3s;
+      border: 1px solid #001f54;
+  }
+  
+      .btn:hover {
+          background: #f0f0f0;
+      }
+  
+  /* Authentication Container */
+  .auth-container {
+      background: white;
+      max-width: 450px;
+      margin: 100px auto;
+      padding: 40px 30px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+      border-radius: 15px;
+      text-align: center;
+      animation: fadeInUp 1.2s ease;
+      min-width: 40%;
+  }
+  
+      .auth-container h2 {
+          color: #001f54;
+          margin-bottom: 20px;
+          font-size: 30px;
+      }
+  
+  .input-group {
+      text-align: left;
+      margin-bottom: 20px;
+  }
+  
+      .input-group label {
+          font-weight: 600;
+          display: block;
+          margin-bottom: 8px;
+          color: #333;
+      }
+  
+      .input-group input {
+          width: 100%;
+          padding: 12px;
+          border: 1px solid #ccc;
+          border-radius: 8px;
+          font-size: 16px;
+          transition: border-color 0.3s, box-shadow 0.3s;
+      }
+  
+          .input-group input:focus {
+              border-color: #001f54;
+              box-shadow: 0 0 5px rgba(0, 31, 84, 0.5);
+              outline: none;
+          }
+  
+  /* Buttons */
+  .btn2 {
+      background: #001f54;
+      color: white;
+      border: none;
+      padding: 12px;
+      border-radius: 30px;
+      cursor: pointer;
+      width: 100%;
+      font-size: 18px;
+      margin-top: 10px;
+      transition: background 0.3s, transform 0.2s;
+  }
+  .btn2:hover {
+          background: #003580;
+          transform: scale(1.02);
+      }
+  
+  /* Switch between login and signup */
+  .switch {
+      margin-top: 20px;
+      font-size: 16px;
+  }
+  
+      .switch a {
+          color: #001f54;
+          font-weight: 600;
+          text-decoration: none;
+      }
+  
+          .switch a:hover {
+              text-decoration: underline;
+          }
+  
+
+  @keyframes fadeInUp {
+      from {
+          opacity: 0;
+          transform: translateY(50px);
+      }
+  
+      to {
+          opacity: 1;
+          transform: translateY(0);
+      }
+  }
+  
+  @keyframes fadeDown {
+      from {
+          opacity: 0;
+          transform: translateY(-30px);
+      }
+  
+      to {
+          opacity: 1;
+          transform: translateY(0);
+      }
+  }
+  
+  /* / Responsive * */
+  @media (max-width: 600px) {
+      header {
+          flex-direction: column;
+          text-align: center;
+      }
+  
+      nav ul {
+          flex-direction: column;
+          margin-top: 10px;
+      }
+  }
+  
